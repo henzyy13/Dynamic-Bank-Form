@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/main.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+</head>
+<body>
+    <div class="main-div">
+        <h1>TRANSFER TO BANK ACCOUNT</h1>
+        <section class="div-1">
+            <div>
+                <h4>Currency</h4>
+                <input list="currencies" name="currency" placeholder="Select a currency">
+                
+                <datalist id="currencies">
+                <option value="Euro - EUR"></option>
+                <option value="Ghanaian Cedi - GHS"></option>
+                <option value="Kenyan Shilling - KES"></option>
+                <option value="Malawian Kwacha - MWK"></option>
+                <option value="Nigerian Naira - NGN"></option>
+                <option value="Pound Sterling - GBP"></option>
+                <option value="Sierra Leonean Leone - SLL"></option>
+                <option value="South African Rand - ZAR"></option>
+                <option value="Tanzanian Shilling - TZS"></option>
+                <option value="Ugandan Shilling - UGX"></option>
+                <option value="United States Dollar - USD"></option>
+                <option value="West African CFA Franc - XOF"></option>
+                <option value="Central African CFA Franc - XAF"></option>
+                </datalist>
+            </div>
+            <div>
+                <h4>Amount</h4>
+                <input type="number" placeholder="Enter amount" name="amount" required="true">
+            </div>
+        </section>
+        
+        <!-- Countries section  -->
+         <section>
+            <h4>Countries</h4>
+            <!-- <input id="country" type="text" list="countries"> -->
+            <select id="country">
+                <option value="">Select Country</option>
+                <option value="AT">Austria</option>
+                <option value="BE">Belgium</option>
+                <option value="CM">Cameroon</option>
+                <option value="CI">Cote D'Ivoire</option>
+                <option value="CY">Cyprus</option>
+                <option value="EG">Egypt</option>
+                <option value="EE">Estonia</option>
+                <option value="ET">Ethiopia</option>
+                <option value="FI">Finland</option>
+                <option value="FR">France</option>
+                <option value="DE">Germany</option>
+                <option value="GH">Ghana</option>
+                <option value="GR">Greece</option>
+                <option value="IE">Ireland</option>
+                <option value="IT">Italy</option>
+                <option value="KE">Kenya</option>
+                <option value="LV">Latvia</option>
+                <option value="LT">Lithuania</option>
+                <option value="LU">Luxembourg</option>
+                <option value="MW">Malawi</option>
+                <option value="MT">Malta</option>
+                <option value="NL">Netherlands</option>
+                <option value="NG">Nigeria</option>
+                <option value="PT">Portugal</option>
+                <option value="SN">Senegal</option>
+                <option value="SL">Sierra Leone</option>
+                <option value="SK">Slovakia</option>
+                <option value="SI">Slovenia</option>
+                <option value="ZA">South Africa</option>
+                <option value="ES">Spain</option>
+                <option value="TZ">Tanzania</option>
+                <option value="UG">Uganda</option>
+                <option value="GB">United Kingdom</option>
+                <option value="US">United States</option>
+          </select>
+        </section>
+        
+        <h2>BENEFICIARY INFO</h2>
+            <div>
+                <h4>Account number</h4>
+                <input class="account-no" type="text" name="account_number" required="true">
+            </div>
+
+        <section class="div-1">
+            <div>
+                <h4>Beneficiary name</h4>
+                <input type="text" name="beneficiary_name" required="true">
+            </div>
+            <div>
+                <h4>Bank name</h4>
+                <input type="text" name="bank_name" required="true">
+            </div>
+        </section>
+
+        <!-- Europe -->
+        <section class="europe hidden">
+            <div class="div-1">
+                <div>
+                    <h4>Routing Number</h4>
+                    <input required="true" type="text" id="routing_number" placeholder="Enter routing number">
+                </div>
+                <div>
+                    <h4>Swift Code</h4>
+                    <input required="true" type="text" id="swift_code" placeholder="Enter Swift code">
+                </div>
+            </div>
+            
+            <div class="div-1">
+                <div>
+                    <h4>Postal Code</h4>
+                    <input required="true" type="text" id="postal_code" placeholder="Enter postal code">
+                </div>
+                <div>
+                    <h4>Beneficiary city</h4>
+                    <input required="true" type="text" id="city" placeholder="Enter city">
+                </div>
+            </div>
+
+            <div class="div-1">
+                <div>
+                    <h4>Street Number</h4>
+                    <input required="true" type="text" id="street_number" placeholder="Enter street number">
+                </div>
+                <div>
+                    <h4>Street Name</h4>
+                    <input required="true" type="text" id="street_name" placeholder="Enter street name">
+                </div>
+            </div>
+            
+            <div>
+                <h2>SENDER INFO</h2>
+                <h4>Sender name</h4>
+                <input type="text" name="sender_name" required="true">
+                <h4>Sender address</h4>
+                <input type="text" name="sender_address" required="true">
+            </div>
+            
+        </section>
+
+ 
+        <section class="usa hidden"> 
+            <div class="div-1">
+                <div>
+                    <h4>Routing Number</h4>
+                    <input type="text" id="routing_number" placeholder="Enter routing number">
+                </div>
+                <div>
+                    <h4>Swift Code</h4>
+                    <input type="text" id="swift_code" placeholder="Enter Swift code">
+                </div>
+            </div>
+            
+            <h4 class="last">Beneficiary Address</h4>
+            <input type="text" id="beneficiary_address" placeholder="Enter beneficiary address">
+        </section>
+
+
+        <section class="ghana hidden">
+            <h4>Branch code</h4>
+            <input type="text" name="destination_branch_code" placeholder="destination_branch_code" required="true">
+        </section>
+
+        <section class="kenya hidden">
+            <h3>Mobile number</h3>
+            <input type="number" name="mobile_number" required="true">
+            <h4>Sender name</h4>
+            <input type="text" name="sender_name" required="true">
+        </section>
+
+        <section class="SouthAfrica hidden">
+            <div class="div-1">
+                <div>
+                    <h4>Email</h4>
+                    <input required="true" type="text" name="email" placeholder="Enter email address">
+                </div>
+                <div>
+                    <h4>Mobile Number</h4>
+                    <input required="true" type="text" name="mobile_number" placeholder="Mobile Number">
+                </div>
+            </div>
+            
+            <div class="div-1">
+                <div>
+                    <h4>First Name</h4>
+                    <input required="true" type="text" name="first_name" placeholder="Enter first name">
+                </div>
+                <div>
+                    <h4>Last Name</h4>
+                    <input required="true" type="text" name="last_name" placeholder="Enter last name">
+                </div>
+            </div>
+            <h4>Beneficiary Address</h4>
+            <input required="true" type="text" name="recipient_address" placeholder="Enter address">
+
+        </section>
+        
+            <section class="sender hidden">
+                <h2>SENDER INFO</h2>
+                <h4>Sender name</h4>
+                <input type="text" name="sender_name" required="true">
+                <h4>Sender address</h4>
+                <input type="text" name="sender_address" required="true">
+            </section>
+        <h4>Narration</h4>
+        <input class="narration" type="text" placeholder="Enter note(optional)">
+<br>
+
+        <button>Proceed</button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
